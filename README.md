@@ -6,9 +6,9 @@
 
 **Desenvolvedora com olhar criativo — transformo ideias em aplicações mobile e experiências visuais que conectam tecnologia e design.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-mariavitoria-F2A09A?style=flat-square&logo=github&logoColor=white)](https://github.com/mariavitoria)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Maria%20Vitória-E8756D?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/mariavitoriasales)
-[![Email](https://img.shields.io/badge/Email-mariavitoria%40email.com-FAD5D2?style=flat-square&logo=gmail&logoColor=white)](mailto:mariavitoria@email.com)
+[![GitHub](https://img.shields.io/badge/GitHub-mariavitoria-F2A09A?style=flat-square&logo=github&logoColor=white)](https://github.com/MaVVieSales)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Maria%20Vitória-E8756D?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/maria-vitória-sales-dos-santos)
+[![Email](https://img.shields.io/badge/Email-mariavitoria%40email.com-FAD5D2?style=flat-square&logo=gmail&logoColor=white)](mailto:maria.vitoriappe@gmail.com)
 
 </div>
 
@@ -137,9 +137,9 @@ Estou aberta a oportunidades de **estágio**, **projetos freelance** e **colabor
 
 | Canal | Link |
 |---|---|
-| 📧 Email | [mariavitoria@email.com](mailto:mariavitoria@email.com) |
-| 🐙 GitHub | [github.com/mariavitoria](https://github.com/mariavitoria) |
-| 💼 LinkedIn | [linkedin.com/in/mariavitoriasales](https://linkedin.com/in/mariavitoriasales) |
+| 📧 Email | [mariavitoria@email.com](mailto:maria.vitoriappe@email.com) |
+| 🐙 GitHub | [github.com/mariavitoria](https://github.com/MaVVieSales) |
+| 💼 LinkedIn | [linkedin.com/in/mariavitoriasales](https://linkedin.com/in/maria-vitória-sales-dos-santos) |
 
 </div>
 
